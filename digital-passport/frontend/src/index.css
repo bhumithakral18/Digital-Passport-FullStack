@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FFFFFF;
+    color: #97492E;
+  }
+}
+
+.terracotta-border {
+  border: 1px solid #F1D4C7;
+}
